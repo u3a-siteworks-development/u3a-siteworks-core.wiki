@@ -17,7 +17,7 @@ The plugin requires the open source [Meta Box plugin](https://wordpress.org/plug
 
 ## Documentation
 
-Foe user documentation, please refer to the [SiteWorks website](https://siteworks.u3a.org.uk/u3a-siteworks-training/)
+Foe user documentation, please refer to the [SiteWorks website](https://siteworks.u3a.org.uk/user-guide-betterdocs/)
 
 ## Use of u3a trademark
 
